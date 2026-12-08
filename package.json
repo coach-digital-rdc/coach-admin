@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "storybook": "storybook dev -p 3002",
     "build-storybook": "storybook build",
-    "lint": "eslint . --ext .ts,.tsx"
+    "lint": "eslint . --ext .ts,.tsx",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@chakra-ui/icons": "^2.0.17",
@@ -37,6 +38,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.21.0",
+    "@playwright/test": "1.65.0",
     "@rollup/plugin-dsv": "^3.0.4",
     "@types/file-saver": "^2.0.7",
     "@types/node": "^18.14.6",

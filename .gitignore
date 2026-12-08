@@ -24,3 +24,8 @@ dist-ssr
 
 # Enviroment variables
 .env
+
+# Results of the Playwright runs
+test-results
+playwright-report
+e2e/.auth.json
